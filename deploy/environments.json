@@ -1,0 +1,1 @@
+{"test":{"mode":"local-simulation","artifact_policy":"tagged-zip"},"prod":{"mode":"local-simulation","artifact_policy":"promote-tested-sha256","rollback_sla_seconds":1800}}
