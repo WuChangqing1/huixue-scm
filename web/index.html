@@ -1,2 +1,2 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>慧学 1.5</title>
-<h1>慧学课程与考试服务平台 v1.5</h1><p>题库与答题服务</p><a href="/api/questions">查看题库</a></html>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>慧学 2.0</title><style>body{font:18px system-ui;max-width:720px;margin:3rem auto;padding:1rem}section{background:#edf4ff;padding:1rem;border-radius:12px}</style>
+<h1>慧学课程与考试服务平台 v2.0</h1><a href="/api/questions">题库</a> | <a href="/mobile">移动端</a><h2>成绩分析</h2><section id="report">加载中</section><script>fetch('/api/report').then(r=>r.json()).then(d=>{document.getElementById('report').textContent=`人数：${d.count}　平均分：${d.average??'暂无'}　最高分：${d.maximum??'暂无'}`}).catch(()=>{document.getElementById('report').textContent='暂不可用'})</script></html>
