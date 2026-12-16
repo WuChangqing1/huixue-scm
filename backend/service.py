@@ -1,7 +1,7 @@
 from backend.question_bank import QUESTIONS, public_questions
 from backend.reporting import summarize
 
-VERSION = "2.0.0"
+VERSION = "2.0.1"
 SCORES = [80, 90, 70]
 
 def questions():
